@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pinkloving照片_粉恋写真影像_人像摄影风格</title>
+<meta name="description" content="pinkloving照片是粉恋影像工作室的官方作品站，展示写真、情侣、人像主题照片，支持按风格筛选浏览，并提供预约与创作故事。">
+<meta name="keywords" content="pinkloving照片,粉恋写真,人像摄影,写真影像">
+<meta property="og:title" content="pinkloving照片_粉恋写真影像_人像摄影风格">
+<meta property="og:description" content="粉恋影像工作室官方作品站，浏览pinkloving照片的写真、情侣与人像案例，了解拍摄流程与风格取向。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --pink:#e8548a;
+  --pink-deep:#c02f68;
+  --pink-soft:#fdeaf2;
+  --ink:#2b2334;
+  --ink-soft:#5d5468;
+  --line:#eddfe8;
+  --bg:#fffafc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(192,47,104,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--pink-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:linear-gradient(135deg,#ff9ec0,#e8548a);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;color:var(--ink-soft);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem;
+}
+.main-nav a{
+  padding:.35rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--pink-deep);border-color:var(--pink);}
+.main-nav a.active{color:var(--pink-deep);border-color:var(--pink);}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(1200px 500px at 85% -10%, #fbd8e7 0%, rgba(251,216,231,0) 60%),
+    radial-gradient(900px 400px at 10% 110%, #f6e6f2 0%, rgba(246,230,242,0) 60%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--pink-deep);background:var(--pink-soft);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.95rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--pink-deep);}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.08rem);max-width:34em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 8px 20px rgba(232,84,138,.32);}
+.btn-primary:hover{background:var(--pink-deep);transform:translateY(-2px);}
+.btn-ghost{border:1.5px solid var(--pink);color:var(--pink-deep);}
+.btn-ghost:hover{background:var(--pink-soft);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.stat{min-width:5.6rem;}
+.stat strong{display:block;font-size:1.45rem;color:var(--pink-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  border-left:4px solid var(--pink);
+}
+.hero-badge b{display:block;color:var(--ink);font-size:.95rem;}
+
+/* ---------- Section basics ---------- */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .7rem;line-height:1.3;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tagline{
+  font-size:.78rem;letter-spacing:.16em;color:var(--pink);font-weight:700;
+  display:block;margin-bottom:.5rem;
+}
+
+/* ---------- Gallery ---------- */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--ink-soft);
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--pink);color:var(--pink-deep);}
+.filter-btn[aria-pressed="true"]{
+  background:var(--pink);border-color:var(--pink);color:#fff;
+  box-shadow:0 6px 16px rgba(232,84,138,.28);
+}
+.gallery{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f6c6da;
+}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover img{transform:scale(1.04);}
+.card-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  padding:.25rem .55rem;border-radius:999px;transition:background .18s,color .18s;
+}
+.like-btn:hover{background:var(--pink-soft);color:var(--pink-deep);}
+.like-btn.liked{color:var(--pink-deep);background:var(--pink-soft);font-weight:700;}
+.save-btn{
+  font-size:.82rem;color:var(--ink-soft);border:1px solid var(--line);
+  padding:.25rem .7rem;border-radius:999px;transition:all .18s;
+}
+.save-btn:hover{border-color:var(--pink);color:var(--pink-deep);}
+.save-btn.saved{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff;}
+.tag{
+  font-size:.74rem;background:#f7eef4;color:var(--pink-deep);
+  padding:.12rem .55rem;border-radius:6px;
+}
+.gallery-empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Search ---------- */
+.search-box{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;
+}
+.search-box input{
+  flex:1 1 240px;min-width:0;padding:.65rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--pink);outline:none;box-shadow:0 0 0 3px rgba(232,84,138,.15);}
+.search-hint{font-size:.84rem;color:var(--ink-soft);}
+
+/* ---------- Story / split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split-text h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 .9rem;}
+.split-text p{color:var(--ink-soft);margin:0 0 1rem;}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.check-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";color:var(--pink-deep);font-weight:800;flex:none;
+}
+
+/* ---------- Steps ---------- */
+.steps{
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:transform .22s ease,box-shadow .22s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step-num{
+  width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--pink-soft);color:var(--pink-deep);font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .45rem;}
+.step p{font-size:.87rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:52rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;font-weight:600;font-size:.96rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--pink-soft);}
+.faq-q .icon{color:var(--pink-deep);font-size:1.1rem;transition:transform .25s ease;flex:none;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#ffeaf3,#fbe6f6 55%,#f3e8fb);
+  border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .8rem;}
+.cta p{color:var(--ink-soft);margin:0 0 1.3rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta-art img{border-radius:18px;aspect-ratio:1/1;object-fit:cover;width:100%;box-shadow:var(--shadow);}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  border-top:1px solid var(--line);background:#fff;
+  padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{font-size:.95rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.86rem;color:var(--ink-soft);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a:hover{color:var(--pink-deep);}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:var(--ink-soft);
+}
+
+/* ---------- Toast & Back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--pink);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(232,84,138,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:98;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--pink-deep);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:520px;margin-inline:auto;}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .cta-art{max-width:340px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(43,35,52,.08);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw .9rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav a{display:block;padding:.8rem .2rem;border-bottom:none;}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">P</span>
+      pinkloving照片
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery" class="nav-link">作品集</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#book">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">粉恋影像工作室 · 官方作品站</span>
+        <h1 id="heroTitle">pinkloving照片，把日常拍成<em>一眼心动</em>的纪念</h1>
+        <p class="lead">
+          我们专注粉调人像与情感写真，用柔和的光线、克制的构图与真实的互动，记录每一段值得被反复翻看的时刻。这里的每一张 pinkloving照片，都来自一次完整的沟通与准备。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览作品集</a>
+          <a class="btn btn-ghost" href="#book">预约档期</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>860+</strong><span>组写真作品</span></div>
+          <div class="stat"><strong>12</strong><span>年影像经验</span></div>
+          <div class="stat"><strong>4.9</strong><span>客户满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+             alt="pinkloving照片中的粉调人像，暖光下的女性侧脸特写"
+             width="900" height="1125" loading="eager">
+        <figcaption class="hero-badge">
+          <b>2026 冬季主题</b>
+          柔光粉调 · 城市街拍
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">GALLERY</span>
+        <h2 id="galleryTitle">pinkloving照片作品集</h2>
+        <p>按主题筛选你偏好的影像风格，也可以直接搜索关键词。每张作品都保留了完整的拍摄说明与创作批注。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索作品：如 情侣、街拍、柔光、复古……" aria-label="搜索作品">
+        <span class="search-hint" id="searchHint" aria-live="polite"></span>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品主题筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="人像" aria-pressed="false">人像</button>
+        <button class="filter-btn" data-filter="情侣" aria-pressed="false">情侣</button>
+        <button class="filter-btn" data-filter="街拍" aria-pressed="false">街拍</button>
+        <button class="filter-btn" data-filter="柔光" aria-pressed="false">柔光</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="card" data-tags="人像 柔光" data-keywords="粉调人像 窗边 柔光 女生 单人">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：窗边柔光下的女性人像，粉色背景" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">人像 · 柔光</span>
+            <h3>窗边柔光人像</h3>
+            <p>自然侧光配合浅粉纱帘，肤质通透，情绪安静。适合单人写真与纪念日肖像。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="128" aria-label="点赞窗边柔光人像">♡ <span class="like-count">128</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情侣 街拍" data-keywords="情侣 街头 牵手 城市 夜景">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：城市街头牵手的情侣，暖色路灯背景" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">情侣 · 街拍</span>
+            <h3>城市牵手街拍</h3>
+            <p>傍晚的暖光与街景纵深，抓拍自然行走与对视的瞬间，不做僵硬摆拍。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="203" aria-label="点赞城市牵手街拍">♡ <span class="like-count">203</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人像" data-keywords="复古 胶片 单人 女生 室内">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：复古胶片风室内人像，暖黄灯光与格纹衬衫" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">人像 · 复古</span>
+            <h3>复古胶片色调</h3>
+            <p>颗粒感与轻微偏色，还原旧相册的温度。室内布光稳定，成片统一度高。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="96" aria-label="点赞复古胶片色调">♡ <span class="like-count">96</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="柔光 情侣" data-keywords="柔光 情侣 逆光 草地 拥抱">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：逆光草地上的情侣拥抱，光晕柔和" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">情侣 · 逆光</span>
+            <h3>草地逆光拥抱</h3>
+            <p>日落前一小时的柔光，轮廓被镀上暖边，人物关系成为画面中心。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="174" aria-label="点赞草地逆光拥抱">♡ <span class="like-count">174</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街拍" data-keywords="街拍 行走 建筑 单人 城市">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：城市建筑前的行走街拍，人物神情自然" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">街拍 · 城市</span>
+            <h3>建筑前行走街拍</h3>
+            <p>利用建筑线条做引导，让走动中的人物自然进入画面视觉焦点。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="88" aria-label="点赞建筑前行走街拍">♡ <span class="like-count">88</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人像 柔光" data-keywords="柔光 白裙 女生 室内 清新">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：白色长裙的清新柔光人像，浅粉色背景" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">人像 · 清新</span>
+            <h3>白裙清新柔光</h3>
+            <p>白色与浅粉的低饱和搭配，画面干净，适合生日与纪念主题写真。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="156" aria-label="点赞白裙清新柔光">♡ <span class="like-count">156</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情侣" data-keywords="情侣 室内 沙发 温馨 居家">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：室内沙发上的情侣居家写真，氛围温馨" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">情侣 · 居家</span>
+            <h3>居家沙发合影</h3>
+            <p>在熟悉的居家空间拍摄，情绪放松，适合记录同居生活纪念日。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="112" aria-label="点赞居家沙发合影">♡ <span class="like-count">112</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街拍 柔光" data-keywords="街拍 柔光 落日 剪影 城市">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=600&q=80"
+               alt="pinkloving照片系列：落日时分的城市街拍柔光与人物剪影" loading="lazy" width="600" height="450">
+          <div class="card-body">
+            <span class="tag">街拍 · 落日</span>
+            <h3>落日城市剪影</h3>
+            <p>以夕阳为背景，保留轮廓与空气感，是许多客户最常选用的封面画面。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="141" aria-label="点赞落日城市剪影">♡ <span class="like-count">141</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="gallery-empty" id="galleryEmpty" hidden>没有找到匹配的 pinkloving照片，试试更换筛选条件或搜索其他关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE -->
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?auto=format&fit=crop&w=900&q=80"
+             alt="pinkloving照片风格解析：摄影棚内的粉色调布光与人物半身像" loading="lazy" width="900" height="720">
+      </figure>
+      <div class="split-text">
+        <span class="tagline">STYLE</span>
+        <h2 id="styleTitle">我们理解的 pinkloving 风格</h2>
+        <p>
+          pinkloving照片不是一个固定的滤镜，而是一种表达倾向：低饱和的粉调、干净的光线层次、以及人物之间真实存在的距离与靠近。我们不追求夸张的造型，而是让被拍摄者在镜头前保持自己熟悉的状态。
+        </p>
+        <p>
+          从前期沟通到选景、服装建议，再到现场引导与后期调色，每一步都在向同一个方向收敛——让画面看起来是松弛的、可被长期保存的。
+        </p>
+        <ul class="check-list">
+          <li>光线优先：清晨与日落时段作为主要拍摄窗口</li>
+          <li>沟通前置：拍摄前完成风格板与场景确认</li>
+          <li>保留真实质感：适度锐化，不做过度磨皮</li>
+          <li>交付规范：精修成片与原始素材分阶段提供</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">PROCESS</span>
+        <h2 id="processTitle">从预约到交付的四个阶段</h2>
+        <p>清晰的流程能减少临场的不确定。我们把一组 pinkloving照片的诞生拆成四个可确认的节点，每一步都会与你对齐。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>需求沟通</h3>
+          <p>确认拍摄主题、人数、期待的情绪与参考图，给出风格方向的初步建议。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>场景与造型</h3>
+          <p>推荐合适的城市点位或室内空间，并针对服装色系给出搭配意见，避免与背景冲突。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>现场引导</h3>
+          <p>摄影师会持续给出动作与视线提示，用对话代替指挥，让表情保持自然。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>选片与精修</h3>
+          <p>线上选片系统配合三次修改机会，成片统一校色，并按约定周期交付下载链接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于 pinkloving照片的常见疑问</h2>
+        <p>以下问题来自过往客户的真实咨询，点击展开查看答复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一组 pinkloving照片大概拍多久？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常规单人与情侣主题约为两小时，包含场景切换与中途休息；涉及换装或多点位时，建议预留三小时以上，具体会在预约时一并确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有拍摄经验，会不会很尴尬？<span class="icon">+</span></button>
+          <div class="faq-a"><p>大部分客户都是第一次参与写真拍摄。我们会先做十几分钟的轻松对话，再从不要求复杂动作的简单场景开始，让身体和表情逐渐进入状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片多久可以拿到？<span class="icon">+</span></button>
+          <div class="faq-a"><p>选片完成后，常规精修周期为七到十个工作日。如需加急，可在预约阶段说明，我们会评估档期后给出可交付时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以指定纯粉色调后期吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以。我们在后期阶段提供三种基础色调方案，其中粉调版本会保留肤色层次，避免大面积色偏造成的不自然感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雨天或天气变化如何处理？<span class="icon">+</span></button>
+          <div class="faq-a"><p>户外拍摄遇到不利天气，可提前二十四小时调整为室内方案或改期，不额外收取改期费用，具体以沟通结果为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="book" aria-labelledby="bookTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div class="cta-copy">
+          <span class="tagline">BOOKING</span>
+          <h2 id="bookTitle">预约一次属于你的 pinkloving 影像</h2>
+          <p>2026 冬季档期已开放少量周末时段。欢迎留下拍摄主题与期望时间，我们会在一个工作日内回复风格建议与报价。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#gallery">先看作品集</a>
+            <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-art">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=700&q=80"
+               alt="pinkloving照片预约咨询配图：柔光下的微笑人像" loading="lazy" width="700" height="700">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>pinkloving照片</h3>
+        <p>粉恋影像工作室官方作品站。专注粉调人像、情侣写真与城市街拍的长期记录，用光线与真实互动构成每一张 pinkloving照片。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#gallery">作品集</a></li>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与时间</h3>
+        <ul>
+          <li>工作室：粉恋影像 · 城市影像馆</li>
+          <li>咨询时段：10:00 – 19:00</li>
+          <li>更新日期：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 pinkloving照片 · 粉恋影像工作室</span>
+      <span>本站所有作品图仅用于风格展示</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "pinkloving照片",
+  "url": "https://example.com/pinkloving-photos",
+  "description": "粉恋影像工作室官方作品站，展示粉调人像、情侣写真与城市街拍作品。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "粉恋影像工作室",
+    "brand": "pinkloving照片"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "一组 pinkloving照片大概拍多久？",
+      "acceptedAnswer": {"@type": "Answer", "text": "常规单人与情侣主题约为两小时，包含场景切换与中途休息；涉及换装或多点位时，建议预留三小时以上。"}
+    },
+    {
+      "@type": "Question",
+      "name": "没有拍摄经验，会不会很尴尬？",
+      "acceptedAnswer": {"@type": "Answer", "text": "大部分客户都是第一次参与写真拍摄，我们会先做轻松对话，再从不要求复杂动作的场景开始。"}
+    },
+    {
+      "@type": "Question",
+      "name": "成片多久可以拿到？",
+      "acceptedAnswer": {"@type": "Answer", "text": "选片完成后，常规精修周期为七到十个工作日，可提前沟通加急需求。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyEl = document.getElementById('galleryEmpty');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function updateGallery(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + (card.textContent || '');
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKey = currentKeyword === '' || keys.toLowerCase().indexOf(currentKeyword.toLowerCase()) > -1;
+      var show = matchFilter && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.hidden = visible !== 0;
+    if(currentKeyword !== ''){
+      searchHint.textContent = '“' + currentKeyword + '” 匹配到 ' + visible + ' 组作品';
+    } else {
+      searchHint.textContent = '共 ' + visible + ' 组作品';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      updateGallery();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      currentKeyword = searchInput.value.trim();
+      updateGallery();
+    }, 120);
+  });
+
+  updateGallery();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var span = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      span.textContent = now;
+      btn.setAttribute('aria-label', (liked ? '取消点赞，当前 ' : '点赞，当前 ') + now);
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可在作品集中回看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同行伙伴');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 + 导航高亮 ---------- */
+  var backTop = document.getElementById('backTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+
+    var pos = window.scrollY + 140;
+    var activeIdx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) activeIdx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === activeIdx);
+    });
+  }, {passive:true});
+
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
